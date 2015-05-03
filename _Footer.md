@@ -1,1 +1,1 @@
-![](https://github.com/plahteenlahti/jrekisteri/blob/master/app/assets/images/pl_logo.png)
+![](https://github.com/plahteenlahti/jrekisteri/blob/master/app/assets/images/pl_logo.png =50)
