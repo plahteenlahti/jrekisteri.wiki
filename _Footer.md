@@ -1,0 +1,1 @@
+![PL Logo](https://github.com/plahteenlahti/jrekisteri/blob/master/app/assets/images/pl_logo.svg)
