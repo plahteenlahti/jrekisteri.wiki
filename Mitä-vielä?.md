@@ -1,0 +1,3 @@
+Jrekisteri ei ole vielä valmis, vaikka näin kuuluisi harjoitustyössä olla. Syynä tähän on se, että rekisteri pitäisi lopulta ottaa käyttöön ja tätä varten featuret ovat täydentyneet projektin edetessä.
+
+Nykyisellä versiolla pystyy lisäilemään ainejärjestöjä, käyttäjiä, ja hallituspestejä. Ainejärjestön luominen tuottaa aina myös oletuksellisesti hallituksen. Ainejärjestön sivuilta pystyykin lisäämään hallitukseen pestejä ja näiden haltijoita. Toistaiseksi pestin haltijan vaihtaminen ei onnistu kovinkaan helposti, mutta tulee korjaantumaan myöhemmin. Samalla täytyy myös asettaa roolit käyttäjille niin, että ainejärjestöön jäseneksi pitää hyväksyä ja näkyvyys ja toiminnot ovat rajattuja oman järjestön sisälle.
